@@ -1,6 +1,6 @@
 cask "openthrottle" do
-  version "0.1.5"
-  sha256 "02f812b74bb74054b6c4bf190d334d6bf1642a3274a4e2561b62668e453e5769"
+  version "0.1.6"
+  sha256 "56a04e35d588fee1c67ca5cd37e2ca8cf41265393c237697c4f011c07aaec56f"
 
   url "https://github.com/OpenThrottle/apex/releases/download/v#{version}/OpenThrottle-#{version}-macos-arm64.dmg"
   name "OpenThrottle"
