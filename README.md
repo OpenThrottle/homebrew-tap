@@ -8,8 +8,8 @@ The [Homebrew](https://brew.sh) tap for [OpenThrottle](https://github.com/OpenTh
 brew install --cask openthrottle/tap/openthrottle
 ```
 
-You need macOS 14 (Sonoma) or later on an Apple silicon Mac. This installs `OpenThrottle.app` and puts
-`ot` and `ot-mcp` on your PATH.
+You need macOS 14 (Sonoma) or later, on an Apple silicon or Intel Mac. This installs `OpenThrottle.app`
+and puts `ot` and `ot-mcp` on your PATH.
 
 If you already installed the app from a DMG, quit it and add `--force` to replace it. Your data stays.
 

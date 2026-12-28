@@ -1,8 +1,11 @@
 cask "openthrottle" do
-  version "0.1.19"
-  sha256 "98e1ae1300b40e72312ff7e0299cc72aace87666861d546afb7b7fe19a5d9914"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://github.com/OpenThrottle/apex/releases/download/v#{version}/OpenThrottle-#{version}-macos-arm64.dmg"
+  version "0.1.21"
+  sha256 arm:   "e9d664bd33f94b1521dc7aaaeafb96cda142dd8ecc8c87ad8df079c9c1aea901",
+         intel: "979d689c570f382d585af3c219f959af91e89290f3acac47f948b0b5d3d22208"
+
+  url "https://github.com/OpenThrottle/apex/releases/download/v#{version}/OpenThrottle-#{version}-macos-#{arch}.dmg"
   name "OpenThrottle"
   desc "Local home for coding agents: plans, tasks, chats and agent runs"
   homepage "https://github.com/OpenThrottle/apex"
@@ -12,7 +15,6 @@ cask "openthrottle" do
     strategy :github_latest
   end
 
-  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "OpenThrottle.app"
