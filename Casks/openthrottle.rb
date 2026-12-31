@@ -1,9 +1,9 @@
 cask "openthrottle" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.23"
-  sha256 arm:   "090ef1817a136c3289954f1a22826e459c0278d75c710c38e265ef4138efb602",
-         intel: "7795457256031d70be5540aaa6087725c7fe71891bf21529e6e1079662c2a22f"
+  version "0.1.41"
+  sha256 arm:   "0065cd455c1c11cea73c42e44a3939445cdf68a1fcf201d8d123beef294342e2",
+         intel: "b0984d9c23fa0e74eb3ae523fc8e02e03ab29f267b04fe75794c954243aa430d"
 
   url "https://github.com/OpenThrottle/apex/releases/download/v#{version}/OpenThrottle-#{version}-macos-#{arch}.dmg"
   name "OpenThrottle"
